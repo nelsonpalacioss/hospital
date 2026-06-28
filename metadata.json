@@ -1,0 +1,6 @@
+{
+  "name": "Seguimiento de Quejas Hospitalarias",
+  "description": "Sistema para registrar, categorizar, alertar y generar reportes mensuales de quejas hospitalarias, estructurado según el organigrama del Hospital Nacional Zacamil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

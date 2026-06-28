@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;750&family=Outfit:wght@400;550;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+@layer base {
+  body {
+    font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    @apply bg-slate-50 text-slate-800 antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+  }
+}
+
+/* Custom Webkit scrollbar for directories */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Print styles for Monthly Report sheets */
+@media print {
+  header, aside, footer, button, .flex-wrap, form, select, input {
+    display: none !important;
+  }
+  
+  main, .lg\:col-span-8, .lg\:col-span-5, .lg\:col-span-12 {
+    width: 100% !important;
+    display: block !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  
+  .bg-white {
+    background-color: white !important;
+    color: black !important;
+  }
+}
